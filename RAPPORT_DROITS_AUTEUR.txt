@@ -1,19 +1,13 @@
 RAPPORT DROITS D'AUTEUR v1
-Derniere execution : 2026-12-07 02:05 UTC
+Derniere execution : 2026-12-07 02:08 UTC
 Bandeau (c) 2026 Yann Merdy : usage educatif libre, commercialisation du code
 et du contenu interdite, textes de loi (CPI). Insertion automatique idempotente.
 
-Fichiers modifies cette execution : 7
-  + ANIMATION_FONCTIONS_DERIVEES_V2.html
-  + DERIVATION_COURS.html
-  + DERIVATION_FONCTIONS_ETUDES.html
-  + DERIVATION_FONCTIONS_OPERATIONS.html
-  + DERIVEES_PCM.html
-  + DERIVEE_POLYNOMES.html
-  + FONCTIONS_COMPOSEES.html
+Fichiers modifies cette execution : 0
 
-Fichiers deja traites (marqueur present, rien a faire) : 0
+Fichiers deja traites (marqueur present, rien a faire) : 7
 
-Fichiers deja equipes d'un element droits d'auteur (a completer manuellement) : 0
+Fichiers deja equipes d'un element droits d'auteur, completes par le
+bandeau complet (element d'origine conserve) : 0
 
 Erreurs : 0
